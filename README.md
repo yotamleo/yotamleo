@@ -3,7 +3,7 @@
      Assets: loop.webp (film loop with the headline baked in below it, 10.3 s, so both loop together), fleet.webp (12 s loop),
      timeline-{dark,light}.svg (plays once), coffee.webp (7 s seamless loop, Astra take A), cv.pdf (to add at publish time). -->
 
-<img src="assets/loop.webp" width="100%" alt="A desk in a Berlin loft becomes a starship bridge. A swarm of agents flies to the sun to harness its power, a teal wall checks every piece, the bad one shatters, and what passes builds a lattice that beams power home. Below it, the line &quot;The sky is the limit.&quot; is checked by the same wall, shatters, and becomes: The sky isn't the limit. It's the power supply.">
+<img src="assets/loop.webp" width="100%" alt="A desk in a Berlin loft becomes a starship bridge. A swarm of agents flies to the sun to harness its power, a teal wall checks every piece, the bad one shatters, and what passes builds a lattice that beams power home. Below it, the line &quot;The sky is the limit.&quot; is checked by the same wall, rearranges its words, and becomes: The limit isn't the sky, it's the power supply.">
 
 <p align="center"><i>Intelligence is everywhere now. The power to run it isn't.</i></p>
 
